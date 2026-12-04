@@ -1,7 +1,7 @@
 url: https://inference.runanywhere.ai/v1/chat/completions
 status: up
 code: 401
-responseTime: 257
-lastUpdated: 2026-12-03T23:14:08.630Z
+responseTime: 45
+lastUpdated: 2026-12-04T23:09:50.302Z
 startTime: 2026-10-29T01:21:36.975Z
 generator: Upptime <https://github.com/upptime/upptime>
